@@ -2,10 +2,13 @@
 
 **Simplifying IT** — practical scripts, commands and quick references for Windows, Linux, Microsoft 365, Entra ID and Cybersecurity.
 
-Daily IT tips from **Tech Stack**:
+Daily IT tips from **Tech Stack** — follow everywhere:
 
 - 🌐 Blog: https://techstack-it.blogspot.com/
 - 📸 Instagram: https://www.instagram.com/tech_stack29/
+- 🧵 Threads: https://www.threads.com/@tech_stack29
+- 👍 Facebook: https://www.facebook.com/tech.stack29
+- ▶️ YouTube: https://youtube.com/@Stack_Tech
 - 🐙 GitHub: https://github.com/tech-stack29
 
 ## ⚠️ Safety first — read before running anything
@@ -54,6 +57,15 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 - Examples use sample names (`contoso.com`, `jdoe`) — replace them before use.
 - Commands were checked for syntax and safety; if you spot an error, please open an issue so it can be corrected.
+
+## 🔗 Connect with Tech Stack
+
+- 🌐 Blog: https://techstack-it.blogspot.com/
+- 📸 Instagram: https://www.instagram.com/tech_stack29/
+- 🧵 Threads: https://www.threads.com/@tech_stack29
+- 👍 Facebook: https://www.facebook.com/tech.stack29
+- ▶️ YouTube: https://youtube.com/@Stack_Tech
+- 🐙 GitHub: https://github.com/tech-stack29
 
 ---
 
