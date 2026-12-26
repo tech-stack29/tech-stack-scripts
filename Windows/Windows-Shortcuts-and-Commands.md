@@ -44,6 +44,7 @@ Tech Stack — Simplifying IT. Blog: https://techstack-it.blogspot.com/
 | `regedit` | Registry Editor (take a backup first!) |
 | `dsa.msc` | Active Directory Users and Computers (RSAT / domain controller) |
 | `gpmc.msc` | Group Policy Management (RSAT / domain controller) |
+| `mrt` | Windows Malicious Software Removal Tool |
 
 ## Useful commands (Command Prompt / PowerShell)
 
