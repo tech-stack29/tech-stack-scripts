@@ -11,7 +11,7 @@ Daily IT tips from **Tech Stack**:
 ## ⚠️ Safety first — read before running anything
 
 - **Test in a lab first.** Never run a new script straight in production.
-- Scripts here are **read-only or report-only by default**. Anything that creates or changes objects is guarded with `-WhatIf` / confirmation and must be enabled deliberately.
+- Scripts here are **read-only or report-only by default**. Anything that creates or changes objects is guarded with preview / `-WhatIf` / confirmation and must be enabled deliberately.
 - **No credentials are stored in this repository.** Never commit passwords, tokens or secrets. Use placeholders such as `contoso.com` and replace them with your own values.
 - Review every script, check the target (computer, OU, tenant) and take a backup / export before making changes.
 - Run PowerShell as Administrator only where a script says it is required.
@@ -32,7 +32,7 @@ Daily IT tips from **Tech Stack**:
 
 - `Windows/Get-GPResultReport.ps1` — generate an HTML Group Policy report (`gpresult`) safely.
 - `AD/Find-InactiveADUsers.ps1` — report-only list of inactive AD users. It does **not** disable or delete anyone.
-- `AD/Import-ADUsersFromCsv-Sample.ps1` — create AD users from Excel (saved as CSV). Runs with `-WhatIf` by default; passwords are prompted securely, never stored in the file.
+- `AD/Import-ADUsersFromCsv-Sample.ps1` — create AD users from Excel (saved as CSV). Preview-only by default; `-CreateUsers` and `-WhatIf` are supported, and passwords are prompted securely, never stored in the file.
 - `Windows/Windows-Shortcuts-and-Commands.md` — Windows keyboard shortcuts and Run commands cheat sheet.
 - `Linux/linux-permissions.md` — `chmod`, `chown` and permission numbers explained with examples.
 - `Networking/Test-NetworkConnectivity.ps1` — ping, DNS lookup and TCP port test in one script.
