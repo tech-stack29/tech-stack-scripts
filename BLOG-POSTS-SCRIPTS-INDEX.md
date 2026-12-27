@@ -51,3 +51,12 @@ Every published post (27) is listed below with its scripts/commands, corrections
 
 ## Follow Tech Stack
 Facebook https://www.facebook.com/tech.stack29/ | Instagram https://www.instagram.com/tech_stack29/ | Threads https://www.threads.com/@tech_stack29 | YouTube https://www.youtube.com/@Stack_Tech | GitHub https://github.com/tech-stack29 | Blog https://techstack-it.blogspot.com/
+
+
+## Update: separate script file for every post and lab downloads
+
+Each of the 27 posts now has its own safe, report-only script file in
+[`Blog-Posts/`](Blog-Posts/README.md) (01-27). Lab downloads are in
+[`Labs/`](Labs/README.md): [Windows Server Lab Manual](Labs/Windows-Server-Lab-Manual.md)
+and [Entra ID Lab Setup](Labs/Entra-ID-Lab-Setup.md). Scripts make no changes,
+store no passwords, and should be reviewed and tested in a lab first.
