@@ -115,3 +115,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ---
 
 *Powered by Tech Stack AI 🤖 — Simplifying IT, one script at a time.*
+## 🔗 Official software links
+
+Need a download for a lab or a fresh build? See **[Official Software Links](OFFICIAL-SOFTWARE-LINKS.md)** — official vendor and project sources only, with guidance on checking licence and lab-evaluation terms, verifying checksums before installing, and a no-affiliation disclaimer.
+
