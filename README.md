@@ -30,6 +30,9 @@ Daily IT tips from **Tech Stack** — follow everywhere:
 | [Intune](Intune/) | Microsoft Intune notes and read-only checks |
 | [Linux](Linux/) | Linux permissions explained, with a safe checking script |
 | [Networking](Networking/) | Connectivity checks: ping, DNS and TCP port tests |
+|  [Blog-Posts](Blog-Posts/)  |  One  separate,  safe  script  for  each  blog  post  |
+|  [Labs](Labs/)  |  Lab  downloads  and  hands-on  practice  files  |
+|  [Study-Material](Study-Material/)  |  Study  notes,  revision  material  and  learning  resources  |
 
 
 ## Blog post scripts and lab downloads index
