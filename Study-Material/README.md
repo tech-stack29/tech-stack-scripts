@@ -8,6 +8,8 @@ Original revision notes made from Tech Stack blog articles. Open a file below â€
 - [Intune Notes](Intune-Notes.md)
 - [Networking Notes](Networking-Notes.md)
 - [Cybersecurity Notes](Cybersecurity-Notes.md)
+- [Interview Q&A Notes](Interview-QA-Notes.md)
+- [Interview Q&A PDF](Interview-QA-Notes.pdf)
 - [All Notes PDF](Tech-Stack-Study-Material.pdf)
 
 Blog: https://techstack-it.blogspot.com/
