@@ -1,0 +1,591 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R] /Count 11 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4254 >>
+stream
+BT /F2 17 Tf 48.0 763.0 Td (Tech Stack Certification Study Material - Index and Notes) Tj ET
+BT /F1 10 Tf 48.0 730.0 Td (One place to plan certification study for IT support, Microsoft, cloud, security, networking, service) Tj ET
+BT /F1 10 Tf 48.0 716.5 Td (management, AI, prompt engineering and AI project management roles.) Tj ET
+BT /F1 10 Tf 48.0 683.5 Td (Golden rules) Tj ET
+BT /F1 10 Tf 48.0 650.5 Td (1. Always download the current official exam skills outline / blueprint first. Domains and weightings) Tj ET
+BT /F1 10 Tf 62.0 637.0 Td (change - this index is a study map, not a replacement for the official outline.) Tj ET
+BT /F1 10 Tf 48.0 621.5 Td (2. Use official vendor resources only for exam facts: Microsoft Learn, CompTIA, AWS Skill Builder,) Tj ET
+BT /F1 10 Tf 62.0 608.0 Td (Google, PeopleCert, Broadcom/VMware, Cisco, PMI, Anthropic/Claude Academy, IBM and DeepLearning.AI. No) Tj ET
+BT /F1 10 Tf 62.0 594.5 Td (exam dumps - they break vendor rules, can cancel your certification, and teach wrong answers. Separate) Tj ET
+BT /F1 10 Tf 62.0 581.0 Td (a proctored exam certification from a course completion certificate/badge - they are not the same) Tj ET
+BT /F1 10 Tf 62.0 567.5 Td (credential.) Tj ET
+BT /F1 10 Tf 48.0 552.0 Td (3. Practise in a lab or trial tenant with fake users only. Never learn on production. Snapshot is not) Tj ET
+BT /F1 10 Tf 62.0 538.5 Td (backup.) Tj ET
+BT /F1 10 Tf 48.0 523.0 Td (4. Study loop for every exam: official outline -> learn one domain -> lab practise -> official practice) Tj ET
+BT /F1 10 Tf 62.0 509.5 Td (questions -> weak-topic revision -> mock under time -> book exam only when mocks are consistently) Tj ET
+BT /F1 10 Tf 62.0 496.0 Td (passing.) Tj ET
+BT /F1 10 Tf 48.0 480.5 Td (5. After passing, connect it to interviews: explain one lab you built and one problem you fixed for) Tj ET
+BT /F1 10 Tf 62.0 467.0 Td (each domain. See Interview Q&A Notes.) Tj ET
+BT /F1 10 Tf 48.0 434.0 Td (Suggested order by career path) Tj ET
+BT /F1 10 Tf 48.0 401.0 Td (- IT support / desktop: Google IT Support or CompTIA A+ -> MS-900 -> MD-102 -> Network+ -> Security+) Tj ET
+BT /F1 10 Tf 48.0 385.5 Td (- Microsoft admin: MS-900 -> AZ-900 -> MD-102 -> AZ-104 -> SC-300) Tj ET
+BT /F1 10 Tf 48.0 370.0 Td (- Security / SOC: SC-900 -> Security+ -> SC-200 -> AZ-500 or SC-300) Tj ET
+BT /F1 10 Tf 48.0 354.5 Td (- Cloud: AZ-900 or AWS Cloud Practitioner -> AZ-104 -> AZ-500) Tj ET
+BT /F1 10 Tf 48.0 339.0 Td (- Networking: Network+ -> CCNA) Tj ET
+BT /F1 10 Tf 48.0 323.5 Td (- Service desk / ITSM: ITIL Foundation alongside any technical cert) Tj ET
+BT /F1 10 Tf 48.0 308.0 Td (- AI projects / AI governance: SC-900 -> AI + AI Governance notes -> PMI-CPMAI \(for leading AI) Tj ET
+BT /F1 10 Tf 62.0 294.5 Td (initiatives, not building models\)) Tj ET
+BT /F1 10 Tf 48.0 279.0 Td (- AI user / prompt engineering: Claude 101 or Google Prompting Essentials -> AI Fluency -> vendor AI) Tj ET
+BT /F1 10 Tf 62.0 265.5 Td (fundamentals \(AI-901, AWS AI Practitioner, or Google Generative AI Leader\)) Tj ET
+BT /F1 10 Tf 48.0 250.0 Td (- AI builder / developer: Python basics -> DeepLearning.AI Generative AI with Large Language Models or) Tj ET
+BT /F1 10 Tf 62.0 236.5 Td (IBM Generative AI Engineering -> Microsoft AI-103 \(Azure\) or Claude API/MCP courses) Tj ET
+BT /F2 13 Tf 48.0 154.5 Td (Microsoft AZ-900 - Azure Fundamentals) Tj ET
+BT /F1 10 Tf 48.0 121.5 Td (- Level / for: Beginner. Anyone starting cloud; good first Microsoft cert.) Tj ET
+BT /F1 10 Tf 48.0 106.0 Td (- Domains: Cloud concepts \(IaaS/PaaS/SaaS, CapEx vs OpEx, shared responsibility\); Azure architecture) Tj ET
+BT /F1 10 Tf 62.0 92.5 Td (and services \(regions, availability zones, resource groups, compute, networking, storage, databases\);) Tj ET
+BT /F1 10 Tf 62.0 79.0 Td (Azure management and governance \(Entra ID, RBAC, Policy, cost management, Azure Monitor, Advisor\).) Tj ET
+BT /F1 10 Tf 48.0 63.5 Td (- Study plan \(2-3 weeks, 1 hr/day\): Week 1 cloud concepts + core services with the free Azure account.) Tj ET
+BT /F1 10 Tf 62.0 50.0 Td (Week 2 identity, governance, cost. Final days: Microsoft Learn practice assessment repeatedly until) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 1 of 11) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4557 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (weak areas are clear.) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Official resources: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) Tj ET
+BT /F1 10 Tf 62.0 751.5 Td (and the free AZ-900 learning paths on Microsoft Learn.) Tj ET
+BT /F1 10 Tf 48.0 736.0 Td (- Lab practise: Create a free Azure account with a spending alert; deploy one VM, one storage account) Tj ET
+BT /F1 10 Tf 62.0 722.5 Td (and one resource group; apply a tag and a budget alert; delete everything after.) Tj ET
+BT /F1 10 Tf 48.0 707.0 Td (- Interview link: Explain IaaS vs PaaS vs SaaS with one real example each; see Entra ID Notes.) Tj ET
+BT /F2 13 Tf 48.0 662.0 Td (Microsoft SC-900 - Security, Compliance and Identity Fundamentals) Tj ET
+BT /F1 10 Tf 48.0 629.0 Td (- Level / for: Beginner. Security awareness for all IT roles.) Tj ET
+BT /F1 10 Tf 48.0 613.5 Td (- Domains: Security, compliance and identity concepts \(Zero Trust, shared responsibility, encryption,) Tj ET
+BT /F1 10 Tf 62.0 600.0 Td (hashing\); Microsoft Entra ID \(authentication, MFA, Conditional Access, identity protection, PIM) Tj ET
+BT /F1 10 Tf 62.0 586.5 Td (concepts\); Microsoft security solutions \(Defender family, Sentinel\); Microsoft compliance solutions) Tj ET
+BT /F1 10 Tf 62.0 573.0 Td (\(Purview, sensitivity labels, DLP, insider risk\).) Tj ET
+BT /F1 10 Tf 48.0 557.5 Td (- Study plan \(2 weeks\): Learn identity first, then Defender/Sentinel, then Purview. Map every product) Tj ET
+BT /F1 10 Tf 62.0 544.0 Td (to "what problem does it solve".) Tj ET
+BT /F1 10 Tf 48.0 528.5 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 515.0 Td (https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-identity-fundamentals/) Tj ET
+BT /F1 10 Tf 48.0 499.5 Td (- Lab practise: In a trial tenant, turn on MFA for a fake user, create a report-only Conditional) Tj ET
+BT /F1 10 Tf 62.0 486.0 Td (Access policy, label a test document with a sensitivity label.) Tj ET
+BT /F1 10 Tf 48.0 470.5 Td (- Interview link: Zero Trust in one line; MFA vs 2FA; see Cybersecurity Notes and AI Governance Notes.) Tj ET
+BT /F2 13 Tf 48.0 425.4 Td (Microsoft MS-900 - Microsoft 365 Fundamentals) Tj ET
+BT /F1 10 Tf 48.0 392.4 Td (- Level / for: Beginner. Microsoft 365 support and sales/admin roles.) Tj ET
+BT /F1 10 Tf 48.0 376.9 Td (- Domains: Microsoft 365 apps and services \(Teams, Exchange, SharePoint, OneDrive, Intune\); security,) Tj ET
+BT /F1 10 Tf 62.0 363.4 Td (compliance, privacy and trust \(Defender, Purview, Entra ID\); Microsoft 365 pricing, licensing and) Tj ET
+BT /F1 10 Tf 62.0 349.9 Td (support \(plans, licence assignment, service health\).) Tj ET
+BT /F1 10 Tf 48.0 334.4 Td (- Study plan \(2 weeks\): Use a Microsoft 365 trial tenant daily: create users, assign licences, check) Tj ET
+BT /F1 10 Tf 62.0 320.9 Td (service health. Learn licence differences by scenario, not by memorising tables.) Tj ET
+BT /F1 10 Tf 48.0 305.4 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 291.9 Td (https://learn.microsoft.com/en-us/credentials/certifications/microsoft-365-fundamentals/) Tj ET
+BT /F1 10 Tf 48.0 276.4 Td (- Lab practise: Trial tenant: create fake users/groups, assign licences, set up Teams and SharePoint) Tj ET
+BT /F1 10 Tf 62.0 262.9 Td (permissions, check the admin centre reports.) Tj ET
+BT /F1 10 Tf 48.0 247.4 Td (- Interview link: Which licence for which user type and why; see Intune Notes.) Tj ET
+BT /F2 13 Tf 48.0 202.4 Td (Microsoft MD-102 - Endpoint Administrator) Tj ET
+BT /F1 10 Tf 48.0 169.4 Td (- Level / for: Associate. Intune / modern desktop admins. Replaces the old MD-100/MD-101 path.) Tj ET
+BT /F1 10 Tf 48.0 153.9 Td (- Domains: Deploy Windows \(Autopilot, provisioning, upgrade\); manage identity and compliance \(Entra) Tj ET
+BT /F1 10 Tf 62.0 140.4 Td (join, Conditional Access, compliance policies\); manage, maintain and protect devices \(Intune) Tj ET
+BT /F1 10 Tf 62.0 126.9 Td (configuration, apps, updates, Defender, BitLocker\); manage applications \(Win32, Microsoft Store, app) Tj ET
+BT /F1 10 Tf 62.0 113.4 Td (protection\).) Tj ET
+BT /F1 10 Tf 48.0 97.9 Td (- Study plan \(4-6 weeks\): Needs hands-on Intune. Week 1-2 deployment/Autopilot, week 3 compliance +) Tj ET
+BT /F1 10 Tf 62.0 84.4 Td (Conditional Access, week 4 apps/updates/security, then practice assessments and troubleshooting) Tj ET
+BT /F1 10 Tf 62.0 70.9 Td (scenarios.) Tj ET
+BT /F1 10 Tf 48.0 55.4 Td (- Official resources:) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 2 of 11) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4632 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (https://learn.microsoft.com/en-us/credentials/certifications/endpoint-administrator/) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Lab practise: Intune trial tenant + one test VM: Autopilot-style enrolment, compliance policy,) Tj ET
+BT /F1 10 Tf 62.0 751.5 Td (configuration profile, Win32 app deployment, update ring, remote wipe vs retire on the test device) Tj ET
+BT /F1 10 Tf 62.0 738.0 Td (only.) Tj ET
+BT /F1 10 Tf 48.0 722.5 Td (- Interview link: Enrolment failure troubleshooting flow; see Intune Notes and Windows Notes.) Tj ET
+BT /F2 13 Tf 48.0 677.5 Td (Microsoft AZ-104 - Azure Administrator) Tj ET
+BT /F1 10 Tf 48.0 644.5 Td (- Level / for: Associate. The core Azure admin cert; needs real Azure practise.) Tj ET
+BT /F1 10 Tf 48.0 629.0 Td (- Domains: Manage Azure identities and governance \(Entra ID, RBAC, Policy, subscriptions\); implement) Tj ET
+BT /F1 10 Tf 62.0 615.5 Td (and manage storage; deploy and manage compute \(VMs, App Service, containers\); configure and manage) Tj ET
+BT /F1 10 Tf 62.0 602.0 Td (virtual networking \(VNet, NSG, DNS, load balancing, VPN\); monitor and maintain resources \(Monitor,) Tj ET
+BT /F1 10 Tf 62.0 588.5 Td (Backup, Site Recovery\).) Tj ET
+BT /F1 10 Tf 48.0 573.0 Td (- Study plan \(6-8 weeks\): One domain per week with labs, then two weeks of scenario practice. Learn) Tj ET
+BT /F1 10 Tf 62.0 559.5 Td (Azure CLI/PowerShell basics alongside the portal.) Tj ET
+BT /F1 10 Tf 48.0 544.0 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 530.5 Td (https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/) Tj ET
+BT /F1 10 Tf 48.0 515.0 Td (- Lab practise: Build a small landing zone: VNet with subnets and NSGs, two VMs, storage with) Tj ET
+BT /F1 10 Tf 62.0 501.5 Td (lifecycle rules, RBAC for a fake user, Azure Policy deny rule, backup vault and a restore test. Set) Tj ET
+BT /F1 10 Tf 62.0 488.0 Td (budget alerts; delete after.) Tj ET
+BT /F1 10 Tf 48.0 472.5 Td (- Interview link: NSG vs firewall, RBAC least privilege, backup vs snapshot; see Networking Notes.) Tj ET
+BT /F2 13 Tf 48.0 427.4 Td (Microsoft SC-300 - Identity and Access Administrator) Tj ET
+BT /F1 10 Tf 48.0 394.4 Td (- Level / for: Associate. Entra ID identity admins.) Tj ET
+BT /F1 10 Tf 48.0 378.9 Td (- Domains: Implement an identity management solution \(users, groups, administrative units, external) Tj ET
+BT /F1 10 Tf 62.0 365.4 Td (identities\); implement authentication and access management \(MFA, SSPR, Conditional Access, identity) Tj ET
+BT /F1 10 Tf 62.0 351.9 Td (protection\); plan and implement workload identities \(app registrations, managed identities, service) Tj ET
+BT /F1 10 Tf 62.0 338.4 Td (principals\); plan and implement identity governance \(entitlement management, access reviews, PIM\).) Tj ET
+BT /F1 10 Tf 48.0 322.9 Td (- Study plan \(4-6 weeks\): Identity basics -> Conditional Access deep dive -> workload identities ->) Tj ET
+BT /F1 10 Tf 62.0 309.4 Td (governance/PIM. Practise every policy in report-only first.) Tj ET
+BT /F1 10 Tf 48.0 293.9 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 280.4 Td (https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/) Tj ET
+BT /F1 10 Tf 48.0 264.9 Td (- Lab practise: Trial tenant: Conditional Access policies with break-glass exclusion, PIM eligible) Tj ET
+BT /F1 10 Tf 62.0 251.4 Td (assignment for a fake admin, access review, app registration with least-privilege permissions.) Tj ET
+BT /F1 10 Tf 48.0 235.9 Td (- Interview link: PIM just-in-time vs permanent admin; Conditional Access lockout prevention; see) Tj ET
+BT /F1 10 Tf 62.0 222.4 Td (Entra ID Notes.) Tj ET
+BT /F2 13 Tf 48.0 177.4 Td (Microsoft SC-200 - Security Operations Analyst) Tj ET
+BT /F1 10 Tf 48.0 144.4 Td (- Level / for: Associate. SOC analysts using Defender XDR and Sentinel.) Tj ET
+BT /F1 10 Tf 48.0 128.9 Td (- Domains: Mitigate threats using Microsoft Defender XDR \(incidents, hunting, Defender for) Tj ET
+BT /F1 10 Tf 62.0 115.4 Td (Endpoint/Office/Identity\); mitigate threats using Microsoft Defender for Cloud; mitigate threats using) Tj ET
+BT /F1 10 Tf 62.0 101.9 Td (Microsoft Sentinel \(connectors, analytics rules, KQL hunting, playbooks/automation\).) Tj ET
+BT /F1 10 Tf 48.0 86.4 Td (- Study plan \(5-7 weeks\): Defender XDR first, then Sentinel, KQL every day in small doses. Learn the) Tj ET
+BT /F1 10 Tf 62.0 72.9 Td (incident lifecycle: detect -> triage -> investigate -> respond -> lessons learned.) Tj ET
+BT /F1 10 Tf 48.0 57.4 Td (- Official resources:) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 3 of 11) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4212 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Lab practise: Use Microsoft's free lab/demo tenants where available; write KQL queries \(where,) Tj ET
+BT /F1 10 Tf 62.0 751.5 Td (project, summarize, join\) on sample data; build one analytics rule and one playbook with human) Tj ET
+BT /F1 10 Tf 62.0 738.0 Td (approval.) Tj ET
+BT /F1 10 Tf 48.0 722.5 Td (- Interview link: Phishing incident flow from alert to purge; see Cybersecurity with AI Notes.) Tj ET
+BT /F2 13 Tf 48.0 677.5 Td (Microsoft AZ-500 - Azure Security Engineer) Tj ET
+BT /F1 10 Tf 48.0 644.5 Td (- Level / for: Associate \(advanced\). Azure security specialists; AZ-104 knowledge expected.) Tj ET
+BT /F1 10 Tf 48.0 629.0 Td (- Domains: Manage identity and access \(Entra ID, PIM, Conditional Access for Azure\); secure networking) Tj ET
+BT /F1 10 Tf 62.0 615.5 Td (\(NSG, Azure Firewall, Private Link, DDoS\); secure compute, storage and databases \(encryption, Key) Tj ET
+BT /F1 10 Tf 62.0 602.0 Td (Vault, Defender for Cloud\); manage security operations \(Monitor, Sentinel integration,) Tj ET
+BT /F1 10 Tf 62.0 588.5 Td (governance/Policy\).) Tj ET
+BT /F1 10 Tf 48.0 573.0 Td (- Study plan \(6-8 weeks after AZ-104\): Map each AZ-104 service to "how do I secure it". Key Vault,) Tj ET
+BT /F1 10 Tf 62.0 559.5 Td (private endpoints and Defender for Cloud recommendations are high value.) Tj ET
+BT /F1 10 Tf 48.0 544.0 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 530.5 Td (https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/) Tj ET
+BT /F1 10 Tf 48.0 515.0 Td (- Lab practise: Secure the AZ-104 lab: Key Vault with managed identity, private endpoint for storage,) Tj ET
+BT /F1 10 Tf 62.0 501.5 Td (Azure Firewall rules, Defender for Cloud secure score improvements, Policy compliance dashboard.) Tj ET
+BT /F1 10 Tf 48.0 486.0 Td (- Interview link: Public endpoint vs Private Link; secrets in Key Vault vs code; see Cybersecurity) Tj ET
+BT /F1 10 Tf 62.0 472.5 Td (Notes.) Tj ET
+BT /F2 13 Tf 48.0 390.4 Td (CompTIA A+) Tj ET
+BT /F1 10 Tf 48.0 357.4 Td (- Level / for: Entry. Desktop/helpdesk foundation. Two exams \(Core 1 and Core 2\).) Tj ET
+BT /F1 10 Tf 48.0 341.9 Td (- Domains: Core 1 - mobile devices, networking basics, hardware, virtualisation/cloud,) Tj ET
+BT /F1 10 Tf 62.0 328.4 Td (hardware/network troubleshooting. Core 2 - operating systems, security, software troubleshooting,) Tj ET
+BT /F1 10 Tf 62.0 314.9 Td (operational procedures.) Tj ET
+BT /F1 10 Tf 48.0 299.4 Td (- Study plan \(6-10 weeks for both\): Hardware hands-on if possible, even an old PC. Learn) Tj ET
+BT /F1 10 Tf 62.0 285.9 Td (troubleshooting methodology properly; many questions test the process, not facts.) Tj ET
+BT /F1 10 Tf 48.0 270.4 Td (- Official resources: https://www.comptia.org/certifications/a - official objectives, CertMaster) Tj ET
+BT /F1 10 Tf 62.0 256.9 Td (Learn/Practice.) Tj ET
+BT /F1 10 Tf 48.0 241.4 Td (- Lab practise: Build/upgrade a PC or VM: install Windows and Linux, drivers, disk partitions \(GPT vs) Tj ET
+BT /F1 10 Tf 62.0 227.9 Td (MBR\), Event Viewer, user accounts, malware removal steps.) Tj ET
+BT /F1 10 Tf 48.0 212.4 Td (- Interview link: Slow PC and no-boot troubleshooting flows; see Windows Notes.) Tj ET
+BT /F2 13 Tf 48.0 167.4 Td (CompTIA Network+) Tj ET
+BT /F1 10 Tf 48.0 134.4 Td (- Level / for: Entry-intermediate. Network support roles.) Tj ET
+BT /F1 10 Tf 48.0 118.9 Td (- Domains: Networking concepts \(OSI, TCP/IP, ports, topologies\); network implementation \(switching,) Tj ET
+BT /F1 10 Tf 62.0 105.4 Td (routing, wireless, WAN\); network operations \(monitoring, documentation, disaster recovery\); network) Tj ET
+BT /F1 10 Tf 62.0 91.9 Td (security \(firewalls, VPN, access control\); network troubleshooting \(methodology, tools, common) Tj ET
+BT /F1 10 Tf 62.0 78.4 Td (issues\).) Tj ET
+BT /F1 10 Tf 48.0 62.9 Td (- Study plan \(5-7 weeks\): Subnetting practise daily until fast. Learn ports with the service and) Tj ET
+BT /F1 10 Tf 62.0 49.4 Td (protocol \(TCP/UDP\).) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 4 of 11) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 4219 >>
+stream
+BT /F1 10 Tf 48.0 778.5 Td (- Official resources: https://www.comptia.org/certifications/network - official objectives and) Tj ET
+BT /F1 10 Tf 62.0 765.0 Td (CertMaster.) Tj ET
+BT /F1 10 Tf 48.0 749.5 Td (- Lab practise: Home lab or Packet Tracer-style simulator: VLANs, DHCP, DNS, static routes, wireless) Tj ET
+BT /F1 10 Tf 62.0 736.0 Td (security, ping/tracert/nslookup/Test-NetConnection flows.) Tj ET
+BT /F1 10 Tf 48.0 720.5 Td (- Interview link: DHCP DORA, DNS record types, OSI bottom-up troubleshooting; see Networking Notes.) Tj ET
+BT /F2 13 Tf 48.0 675.5 Td (CompTIA Security+) Tj ET
+BT /F1 10 Tf 48.0 642.5 Td (- Level / for: Intermediate. The most asked-for entry security cert.) Tj ET
+BT /F1 10 Tf 48.0 627.0 Td (- Domains: General security concepts \(controls, Zero Trust, cryptography basics\); threats,) Tj ET
+BT /F1 10 Tf 62.0 613.5 Td (vulnerabilities and mitigations \(malware, phishing, social engineering\); security architecture) Tj ET
+BT /F1 10 Tf 62.0 600.0 Td (\(network design, cloud, resilience\); security operations \(identity, access, automation, incident) Tj ET
+BT /F1 10 Tf 62.0 586.5 Td (response\); security program management and oversight \(governance, risk, compliance\).) Tj ET
+BT /F1 10 Tf 48.0 571.0 Td (- Study plan \(6-8 weeks\): Concepts first, then lots of scenario questions. Know the difference between) Tj ET
+BT /F1 10 Tf 62.0 557.5 Td (similar terms \(e.g. hashing vs encryption, IDS vs IPS\).) Tj ET
+BT /F1 10 Tf 48.0 542.0 Td (- Official resources: https://www.comptia.org/certifications/security - official objectives and) Tj ET
+BT /F1 10 Tf 62.0 528.5 Td (CertMaster.) Tj ET
+BT /F1 10 Tf 48.0 513.0 Td (- Lab practise: MFA setup, password manager, phishing analysis on sample headers, firewall rules in a) Tj ET
+BT /F1 10 Tf 62.0 499.5 Td (lab VM, backup 3-2-1 test restore.) Tj ET
+BT /F1 10 Tf 48.0 484.0 Td (- Interview link: Spear phishing vs whaling, incident response steps; see Cybersecurity Notes.) Tj ET
+BT /F2 13 Tf 48.0 401.9 Td (AWS Certified Cloud Practitioner) Tj ET
+BT /F1 10 Tf 48.0 368.9 Td (- Level / for: Beginner. AWS equivalent of AZ-900.) Tj ET
+BT /F1 10 Tf 48.0 353.4 Td (- Domains: Cloud concepts; security and compliance \(shared responsibility, IAM basics\); cloud) Tj ET
+BT /F1 10 Tf 62.0 339.9 Td (technology and services \(compute, storage, database, networking core services\); billing, pricing and) Tj ET
+BT /F1 10 Tf 62.0 326.4 Td (support \(pricing models, Cost Explorer, support plans\).) Tj ET
+BT /F1 10 Tf 48.0 310.9 Td (- Study plan \(2-3 weeks\): Free AWS Skill Builder Cloud Practitioner Essentials course, then practice) Tj ET
+BT /F1 10 Tf 62.0 297.4 Td (questions. Learn service names by category.) Tj ET
+BT /F1 10 Tf 48.0 281.9 Td (- Official resources: https://aws.amazon.com/certification/certified-cloud-practitioner/ and) Tj ET
+BT /F1 10 Tf 62.0 268.4 Td (https://skillbuilder.aws/) Tj ET
+BT /F1 10 Tf 48.0 252.9 Td (- Lab practise: AWS free tier with billing alarm: launch and terminate one EC2 instance, create an S3) Tj ET
+BT /F1 10 Tf 62.0 239.4 Td (bucket with versioning, create an IAM user with MFA, then clean up.) Tj ET
+BT /F1 10 Tf 48.0 223.9 Td (- Interview link: Shared responsibility model; CapEx vs OpEx; compare with AZ-900 notes above.) Tj ET
+BT /F2 13 Tf 48.0 178.9 Td (Google IT Support Professional Certificate) Tj ET
+BT /F1 10 Tf 48.0 145.9 Td (- Level / for: Beginner. Structured entry into IT support, no degree needed.) Tj ET
+BT /F1 10 Tf 48.0 130.4 Td (- Domains \(courses\): Technical support fundamentals; computer networking; operating systems) Tj ET
+BT /F1 10 Tf 62.0 116.9 Td (\(Windows/Linux\); system administration and IT infrastructure services; IT security.) Tj ET
+BT /F1 10 Tf 48.0 101.4 Td (- Study plan \(3-6 months part-time\): Follow the course order; do every lab. Pair with A+ objectives) Tj ET
+BT /F1 10 Tf 62.0 87.9 Td (afterwards if you want a vendor cert too.) Tj ET
+BT /F1 10 Tf 48.0 72.4 Td (- Official resources: https://grow.google/certificates/it-support/) Tj ET
+BT /F1 10 Tf 48.0 56.9 Td (- Lab practise: Course labs plus home practise: Linux commands, user/group management, network) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 5 of 11) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4615 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (troubleshooting, ticket-style documentation.) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Interview link: Customer-service + troubleshooting stories; see Interview Q&A Notes.) Tj ET
+BT /F2 13 Tf 48.0 720.0 Td (ITIL Foundation) Tj ET
+BT /F1 10 Tf 48.0 687.0 Td (- Level / for: Beginner. Service desk / ITSM roles; pairs with any technical cert.) Tj ET
+BT /F1 10 Tf 48.0 671.5 Td (- Domains: Key concepts of service management \(value, outcomes, cost, risk\); the four dimensions of) Tj ET
+BT /F1 10 Tf 62.0 658.0 Td (service management; the ITIL service value system and value chain; ITIL practices \(incident, problem,) Tj ET
+BT /F1 10 Tf 62.0 644.5 Td (change, service request, service desk, SLA management\).) Tj ET
+BT /F1 10 Tf 48.0 629.0 Td (- Study plan \(2-4 weeks\): Learn definitions precisely - ITIL exams test exact wording. Connect each) Tj ET
+BT /F1 10 Tf 62.0 615.5 Td (practice to a real ticket example from your work or lab.) Tj ET
+BT /F1 10 Tf 48.0 600.0 Td (- Official resources: https://www.peoplecert.org/ \(official ITIL owner/exam body\) - official book and) Tj ET
+BT /F1 10 Tf 62.0 586.5 Td (sample papers.) Tj ET
+BT /F1 10 Tf 48.0 571.0 Td (- Lab practise: Write sample incident, problem and change records for lab issues; define an SLA and) Tj ET
+BT /F1 10 Tf 62.0 557.5 Td (priority matrix for a fake service desk.) Tj ET
+BT /F1 10 Tf 48.0 542.0 Td (- Interview link: Incident vs request vs problem vs change; SLA breach handling.) Tj ET
+BT /F2 13 Tf 48.0 496.9 Td (VMware \(Broadcom\) - VCTA / VCP) Tj ET
+BT /F1 10 Tf 48.0 463.9 Td (- Level / for: VCTA = associate entry; VCP-DCV = professional data centre virtualisation. Check) Tj ET
+BT /F1 10 Tf 62.0 450.4 Td (current names/requirements - VMware certification moved under Broadcom and rules change.) Tj ET
+BT /F1 10 Tf 48.0 434.9 Td (- Domains: vSphere concepts \(ESXi, vCenter, clusters, datastores, networking\); VM lifecycle) Tj ET
+BT /F1 10 Tf 62.0 421.4 Td (\(templates, clones, snapshots\); availability and resource management \(HA, DRS, vMotion\); security,) Tj ET
+BT /F1 10 Tf 62.0 407.9 Td (backup and troubleshooting basics.) Tj ET
+BT /F1 10 Tf 48.0 392.4 Td (- Study plan \(VCTA 3-4 weeks; VCP 8-12 weeks with lab\): Hands-on lab is essential for VCP. Note: some) Tj ET
+BT /F1 10 Tf 62.0 378.9 Td (VMware paths have training-course requirements - verify on the official page before booking.) Tj ET
+BT /F1 10 Tf 48.0 363.4 Td (- Official resources: https://www.broadcom.com/support/education/vmware - official certification and) Tj ET
+BT /F1 10 Tf 62.0 349.9 Td (training pages.) Tj ET
+BT /F1 10 Tf 48.0 334.4 Td (- Lab practise: Nested ESXi lab or VMware Hands-on Labs \(free official labs\): create VMs, snapshot vs) Tj ET
+BT /F1 10 Tf 62.0 320.9 Td (clone vs template, vMotion concept, HA restart behaviour. Remember: snapshot is not backup.) Tj ET
+BT /F1 10 Tf 48.0 305.4 Td (- Interview link: Snapshot vs backup vs clone; HA vs FT vs backup/DR differences.) Tj ET
+BT /F2 13 Tf 48.0 260.4 Td (Cisco CCNA) Tj ET
+BT /F1 10 Tf 48.0 227.4 Td (- Level / for: Associate. The standard networking cert; deeper than Network+.) Tj ET
+BT /F1 10 Tf 48.0 211.9 Td (- Domains: Network fundamentals \(OSI/TCP-IP, IPv4/IPv6, subnetting\); network access \(VLANs, trunking,) Tj ET
+BT /F1 10 Tf 62.0 198.4 Td (EtherChannel, wireless\); IP connectivity \(static routing, OSPF\); IP services \(DHCP, DNS, NAT, NTP,) Tj ET
+BT /F1 10 Tf 62.0 184.9 Td (SNMP\); security fundamentals \(ACLs, port security, VPN concepts\); automation and programmability) Tj ET
+BT /F1 10 Tf 62.0 171.4 Td (\(controllers, APIs, JSON basics\).) Tj ET
+BT /F1 10 Tf 48.0 155.9 Td (- Study plan \(8-12 weeks\): Lab every topic in Cisco Packet Tracer \(official, free with NetAcad\).) Tj ET
+BT /F1 10 Tf 62.0 142.4 Td (Subnetting and OSPF need repetition. Configuration questions reward practise, not reading.) Tj ET
+BT /F1 10 Tf 48.0 126.9 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 113.4 Td (https://www.cisco.com/site/us/en/learn/training-certifications/certifications/associate/ccna.html and) Tj ET
+BT /F1 10 Tf 62.0 99.9 Td (Cisco Networking Academy \(https://www.netacad.com/\).) Tj ET
+BT /F1 10 Tf 48.0 84.4 Td (- Lab practise: Packet Tracer labs: VLANs + inter-VLAN routing, OSPF single area, ACLs, NAT, DHCP/DNS) Tj ET
+BT /F1 10 Tf 62.0 70.9 Td (services, basic device hardening \(SSH, passwords, banner\).) Tj ET
+BT /F1 10 Tf 48.0 55.4 Td (- Interview link: Explain a packet's journey switch -> router -> DNS -> server; see Networking Notes.) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 6 of 11) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 5361 >>
+stream
+BT /F2 13 Tf 48.0 749.0 Td (PMI-CPMAI - PMI Certified Professional in Managing AI) Tj ET
+BT /F1 10 Tf 48.0 716.0 Td (- Official name: PMI Certified Professional in Managing AI \(PMI-CPMAI\), from Project Management) Tj ET
+BT /F1 10 Tf 62.0 702.5 Td (Institute \(PMI\). Built on the Cognitive Project Management in AI \(CPMAI\) methodology - a) Tj ET
+BT /F1 10 Tf 62.0 689.0 Td (vendor-agnostic, iterative way to run AI/ML, advanced analytics and intelligent automation projects.) Tj ET
+BT /F1 10 Tf 62.0 675.5 Td (It tests managing AI initiatives, not general project management and not hands-on model building.) Tj ET
+BT /F1 10 Tf 48.0 660.0 Td (- Level / for: Professional. Project/product managers, technologists, data/AI professionals, business) Tj ET
+BT /F1 10 Tf 62.0 646.5 Td (analysts and consultants who lead or support AI initiatives. Pairs well after PMP or ITIL, and with AI) Tj ET
+BT /F1 10 Tf 62.0 633.0 Td (governance work.) Tj ET
+BT /F1 10 Tf 48.0 617.5 Td (- Exam facts to verify officially before booking: PMI's September 2025 Examination Content Outline) Tj ET
+BT /F1 10 Tf 62.0 604.0 Td (lists 120 questions \(100 scored + 20 unscored pretest\) in 160 minutes, no scheduled breaks. Completing) Tj ET
+BT /F1 10 Tf 62.0 590.5 Td (PMI's official PMI-CPMAI Exam Prep Course is required before scheduling the exam. No prior project) Tj ET
+BT /F1 10 Tf 62.0 577.0 Td (management, technical or AI experience is required per that outline. Maintain with 30 PDUs every 3) Tj ET
+BT /F1 10 Tf 62.0 563.5 Td (years \(per PMI certification page\). Fees, languages and delivery rules change - confirm on pmi.org.) Tj ET
+BT /F1 10 Tf 48.0 548.0 Td (- Domains \(September 2025 outline\): Support Responsible and Trustworthy AI Efforts \(15%\) -) Tj ET
+BT /F1 10 Tf 62.0 534.5 Td (privacy/security plan, transparency, bias checks, regulatory/policy compliance, accountability) Tj ET
+BT /F1 10 Tf 62.0 521.0 Td (documentation and audit trail; Identify Business Needs and Solutions \(26%\) - problem/personas, AI) Tj ET
+BT /F1 10 Tf 62.0 507.5 Td (feasibility, security/safety/ethics risk, scope statement, ROI, adoption/integration risks, success) Tj ET
+BT /F1 10 Tf 62.0 494.0 Td (criteria/KPIs, business case, resources; Identify Data Needs \(26%\) - required data, data SMEs,) Tj ET
+BT /F1 10 Tf 62.0 480.5 Td (sources/locations, AI workspace/infrastructure, data gathering, privacy/compliance/access, data) Tj ET
+BT /F1 10 Tf 62.0 467.0 Td (evaluation and go/no-go, communicating data understanding; Manage AI Model Development and Evaluation) Tj ET
+BT /F1 10 Tf 62.0 453.5 Td (\(16%\) - model techniques/algorithm selection oversight, QA/QC, training, data) Tj ET
+BT /F1 10 Tf 62.0 440.0 Td (transformation/preparation, data-quality and model-readiness go/no-go decisions; Operationalize AI) Tj ET
+BT /F1 10 Tf 62.0 426.5 Td (Solution \(17%\) - deployment plan and deployment, model governance, solution metrics, final) Tj ET
+BT /F1 10 Tf 62.0 413.0 Td (report/lessons learned, transition and contingency plans.) Tj ET
+BT /F1 10 Tf 48.0 397.5 Td (- CPMAI phases \(methodology, not the same as exam domains\): Business Understanding -> Data) Tj ET
+BT /F1 10 Tf 62.0 384.0 Td (Understanding -> Data Preparation -> Model Development -> Model Evaluation -> Model Operationalization,) Tj ET
+BT /F1 10 Tf 62.0 370.5 Td (iterated as evidence changes, with trustworthy-AI governance throughout.) Tj ET
+BT /F1 10 Tf 48.0 355.0 Td (- Study plan \(4-6 weeks, 1 hr/day\): Week 1 official prep course + CPMAI phases and responsible AI.) Tj ET
+BT /F1 10 Tf 62.0 341.5 Td (Weeks 2-3 the two big domains \(business needs, data needs\) with a worked example project. Week 4 model) Tj ET
+BT /F1 10 Tf 62.0 328.0 Td (development/evaluation + operationalization, metrics and drift/governance. Final week: scenario) Tj ET
+BT /F1 10 Tf 62.0 314.5 Td (practice questions, weak-domain revision, one full timed mock. Learn go/no-go thinking: when to stop,) Tj ET
+BT /F1 10 Tf 62.0 301.0 Td (fix data, or not use AI at all.) Tj ET
+BT /F1 10 Tf 48.0 285.5 Td (- Official resources: https://www.pmi.org/pt-br/certifications/ai-project-management-cpmai \(PMI) Tj ET
+BT /F1 10 Tf 62.0 272.0 Td (certification page; use your region/language version on pmi.org\) and the PMI-CPMAI Examination Content) Tj ET
+BT /F1 10 Tf 62.0 258.5 Td (Outline on pmi.org. Use only the current outline - older CPMAI v7 materials use a different six-domain) Tj ET
+BT /F1 10 Tf 62.0 245.0 Td (outline.) Tj ET
+BT /F1 10 Tf 48.0 229.5 Td (- Lab practise: Run one fake AI project on paper end to end: business problem, feasibility and ROI,) Tj ET
+BT /F1 10 Tf 62.0 216.0 Td (data inventory with owners/quality/privacy checks, model evaluation criteria, bias and risk register,) Tj ET
+BT /F1 10 Tf 62.0 202.5 Td (deployment + monitoring + rollback plan, audit trail. Practise with fake data only; never paste) Tj ET
+BT /F1 10 Tf 62.0 189.0 Td (company data into AI tools.) Tj ET
+BT /F1 10 Tf 48.0 173.5 Td (- Interview link: Why AI projects fail \(no business case, poor data, no governance\), responsible AI in) Tj ET
+BT /F1 10 Tf 62.0 160.0 Td (one minute, data go/no-go; see AI Notes, AI Governance Notes and Cybersecurity with AI Notes.) Tj ET
+BT /F2 13 Tf 48.0 77.9 Td (AI certifications and courses - read this first) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 7 of 11) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 5140 >>
+stream
+BT /F1 10 Tf 48.0 778.5 Td (AI credentials come in three different types. Do not mix them up on a resume:) Tj ET
+BT /F1 10 Tf 48.0 745.5 Td (1. Proctored exam certification - identity-checked exam, vendor badge, renewal rule. Examples:) Tj ET
+BT /F1 10 Tf 62.0 732.0 Td (Microsoft AI-901/AI-103, AWS Certified AI Practitioner, Google Cloud Generative AI Leader, Claude) Tj ET
+BT /F1 10 Tf 62.0 718.5 Td (Certified exams for eligible partners.) Tj ET
+BT /F1 10 Tf 48.0 703.0 Td (2. Professional Certificate / Specialization - a series of online courses with graded work and a) Tj ET
+BT /F1 10 Tf 62.0 689.5 Td (shareable course certificate. Examples: IBM AI Engineering Professional Certificate, DeepLearning.AI) Tj ET
+BT /F1 10 Tf 62.0 676.0 Td (specializations on Coursera. Valuable learning, but not a proctored vendor exam.) Tj ET
+BT /F1 10 Tf 48.0 660.5 Td (3. Course completion badge/certificate - finish lessons and pass quizzes. Examples: Claude Academy) Tj ET
+BT /F1 10 Tf 62.0 647.0 Td (courses, Google Prompting Essentials. Good proof of study, not a licence and not an industry) Tj ET
+BT /F1 10 Tf 62.0 633.5 Td (certification.) Tj ET
+BT /F1 10 Tf 48.0 600.5 Td (Prompt engineering warning: there is no official, industry-standard "Certified Prompt Engineer") Tj ET
+BT /F1 10 Tf 48.0 587.0 Td (licence from Anthropic, OpenAI, Google, Microsoft, AWS or IBM. Any course using that title is a course) Tj ET
+BT /F1 10 Tf 48.0 573.5 Td (certificate. Employers value a prompt portfolio with evaluated examples more than the title.) Tj ET
+BT /F2 13 Tf 48.0 528.5 Td (Anthropic Claude - Claude Academy courses and Claude Certified exams) Tj ET
+BT /F1 10 Tf 48.0 495.5 Td (- Official courses \(completion badges, not certification\): Claude Academy is Anthropic's learning home) Tj ET
+BT /F1 10 Tf 62.0 482.0 Td (\(formerly Anthropic Academy\). Start with Claude 101 for everyday Claude use, then AI Fluency:) Tj ET
+BT /F1 10 Tf 62.0 468.5 Td (Framework & Foundations for human-AI collaboration, then the role course that fits: Claude Code 101) Tj ET
+BT /F1 10 Tf 62.0 455.0 Td (for developers, Claude Platform 101 / Building with the Claude API for API builders, and Model Context) Tj ET
+BT /F1 10 Tf 62.0 441.5 Td (Protocol \(MCP\) courses for tool/agent integration. Course names, lengths and badges change - check the) Tj ET
+BT /F1 10 Tf 62.0 428.0 Td (current catalogue.) Tj ET
+BT /F1 10 Tf 48.0 412.5 Td (- Prompt engineering practise: Anthropic's Prompt Engineering Interactive Tutorial teaches) Tj ET
+BT /F1 10 Tf 62.0 399.0 Td (clear/direct instructions, roles, separating data from instructions, output formatting, step-by-step) Tj ET
+BT /F1 10 Tf 62.0 385.5 Td (thinking, few-shot examples and avoiding hallucinations. It is practise material, not a certification.) Tj ET
+BT /F1 10 Tf 48.0 370.0 Td (- Official exam certifications \(partner route\): Anthropic announced Claude Certified Architect:) Tj ET
+BT /F1 10 Tf 62.0 356.5 Td (Foundations first, then Claude Certified Associate: Foundations, Claude Certified Developer:) Tj ET
+BT /F1 10 Tf 62.0 343.0 Td (Foundations and Claude Certified Architect: Professional for Claude Partner Network members. Exams are) Tj ET
+BT /F1 10 Tf 62.0 329.5 Td (proctored/identity-verified through Pearson, credential issued through Credly, preparation in) Tj ET
+BT /F1 10 Tf 62.0 316.0 Td (Anthropic Partner Academy. Check eligibility first - do not assume a public individual booking route.) Tj ET
+BT /F1 10 Tf 48.0 300.5 Td (- Study plan \(2-4 weeks\): Claude 101 -> AI Fluency -> prompt tutorial exercises -> one API or Claude Code) Tj ET
+BT /F1 10 Tf 62.0 287.0 Td (mini-project with fake data -> evaluation: test the same prompt on 10 sample inputs and record) Tj ET
+BT /F1 10 Tf 62.0 273.5 Td (failures.) Tj ET
+BT /F1 10 Tf 48.0 258.0 Td (- Official resources: https://academy.claude.com/help/faq and) Tj ET
+BT /F1 10 Tf 62.0 244.5 Td (https://www.anthropic.com/news/claude-partner-network and) Tj ET
+BT /F1 10 Tf 62.0 231.0 Td (https://claude.com/changelog/claude-certifications) Tj ET
+BT /F1 10 Tf 48.0 215.5 Td (- Lab practise: Build a prompt library for IT support: ticket summary, log explanation, KB article) Tj ET
+BT /F1 10 Tf 62.0 202.0 Td (draft, change-risk checklist. Add guardrails: fake data only, cite sources, human approval before any) Tj ET
+BT /F1 10 Tf 62.0 188.5 Td (action.) Tj ET
+BT /F1 10 Tf 48.0 173.0 Td (- Interview link: Prompt structure, evaluation, MCP/tool use, prompt injection defence; see AI Notes) Tj ET
+BT /F1 10 Tf 62.0 159.5 Td (and Cybersecurity with AI Notes.) Tj ET
+BT /F2 13 Tf 48.0 114.4 Td (Prompt engineering - skills and honest course options) Tj ET
+BT /F1 10 Tf 48.0 81.4 Td (- Core skills to learn: define task + audience + output format; give context and constraints; separate) Tj ET
+BT /F1 10 Tf 62.0 67.9 Td (instructions from untrusted data; few-shot examples; prompt chaining \(split big jobs\); iteration with) Tj ET
+BT /F1 10 Tf 62.0 54.4 Td (feedback; evaluation sets \(golden examples, pass/fail checks\); structured output \(tables/JSON\);) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 8 of 11) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 5252 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (safety: privacy, hallucination checks, prompt injection, human approval for risky actions.) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Google Prompting Essentials - Google course series on Coursera, under 10 hours, 5-step framework,) Tj ET
+BT /F1 10 Tf 62.0 751.5 Td (earn a Google course certificate. Google states it does not prepare you for a job as a prompt) Tj ET
+BT /F1 10 Tf 62.0 738.0 Td (engineer. Official: https://grow.google/intl/en_ph/prompting-essentials/) Tj ET
+BT /F1 10 Tf 48.0 722.5 Td (- DeepLearning.AI - ChatGPT Prompt Engineering for Developers - short developer course with OpenAI,) Tj ET
+BT /F1 10 Tf 62.0 709.0 Td (basic Python, summarising/inferring/transforming/expanding and a simple chatbot. Treat any) Tj ET
+BT /F1 10 Tf 62.0 695.5 Td (accomplishment/certificate terms as course completion, not certification.) Tj ET
+BT /F1 10 Tf 48.0 680.0 Td (- Anthropic Prompt Engineering Interactive Tutorial - free practise, no certification \(see Claude) Tj ET
+BT /F1 10 Tf 62.0 666.5 Td (section above\).) Tj ET
+BT /F1 10 Tf 48.0 651.0 Td (- Study plan \(1-2 weeks\): One course -> rewrite 20 weak prompts into strong prompts -> build a) Tj ET
+BT /F1 10 Tf 62.0 637.5 Td (30-example evaluation set -> publish a prompt portfolio with before/after and failure cases.) Tj ET
+BT /F1 10 Tf 48.0 622.0 Td (- Lab practise: Same task, three prompt versions, score accuracy/format/safety. Include one) Tj ET
+BT /F1 10 Tf 62.0 608.5 Td (prompt-injection test with fake data and show how instructions/data separation blocks it.) Tj ET
+BT /F1 10 Tf 48.0 593.0 Td (- Interview link: Explain evaluation, not just clever wording; see AI Governance Notes.) Tj ET
+BT /F2 13 Tf 48.0 548.0 Td (Microsoft AI-900 / AI-102 - retired, use AI-901 / AI-103) Tj ET
+BT /F1 10 Tf 48.0 515.0 Td (- Important retirement update: Microsoft retired Exam AI-900 and Exam AI-102 on 30 June 2026. Do not) Tj ET
+BT /F1 10 Tf 62.0 501.5 Td (book or study old AI-900/AI-102 material as if current.) Tj ET
+BT /F1 10 Tf 48.0 486.0 Td (- Microsoft Certified: Azure AI Fundamentals - Exam AI-901 replaces AI-900 for the same fundamentals) Tj ET
+BT /F1 10 Tf 62.0 472.5 Td (credential. Current focus: AI concepts/capabilities and implementing AI solutions with Microsoft) Tj ET
+BT /F1 10 Tf 62.0 459.0 Td (Foundry; Microsoft expects conceptual AI knowledge, Python syntax familiarity and Azure resource) Tj ET
+BT /F1 10 Tf 62.0 445.5 Td (familiarity. Official:) Tj ET
+BT /F1 10 Tf 62.0 432.0 Td (https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/?source=recommendations) Tj ET
+BT /F1 10 Tf 48.0 416.5 Td (- Microsoft Certified: Azure AI Apps and Agents Developer Associate - Exam AI-103 replaces the retired) Tj ET
+BT /F1 10 Tf 62.0 403.0 Td (Azure AI Engineer Associate \(AI-102\). Focus: building generative AI apps and agents on Azure/Microsoft) Tj ET
+BT /F1 10 Tf 62.0 389.5 Td (Foundry, multi-step reasoning and production-ready agent workflows. Python app development expected.) Tj ET
+BT /F1 10 Tf 48.0 374.0 Td (- Study plan: AI-901 in 2-3 weeks with Microsoft Learn + small Foundry labs. AI-103 in 6-8 weeks after) Tj ET
+BT /F1 10 Tf 62.0 360.5 Td (Python/Azure basics: build chat, RAG, tool-using agent and evaluation labs, with responsible AI and) Tj ET
+BT /F1 10 Tf 62.0 347.0 Td (content safety in every lab.) Tj ET
+BT /F1 10 Tf 48.0 331.5 Td (- Lab practise: Trial/free Azure with budget alert: deploy a model, build a grounded chat over fake) Tj ET
+BT /F1 10 Tf 62.0 318.0 Td (documents, add evaluation questions, test prompt-injection and data-leakage cases, delete resources) Tj ET
+BT /F1 10 Tf 62.0 304.5 Td (after.) Tj ET
+BT /F1 10 Tf 48.0 289.0 Td (- Interview link: RAG vs fine-tuning, agents with human approval, responsible AI; see AI Notes.) Tj ET
+BT /F2 13 Tf 48.0 243.9 Td (AWS Certified AI Practitioner \(AIF-C01\)) Tj ET
+BT /F1 10 Tf 48.0 210.9 Td (- Level / for: Foundational proctored exam. People who use AI/ML and generative AI on AWS;) Tj ET
+BT /F1 10 Tf 62.0 197.4 Td (coding/model building not required.) Tj ET
+BT /F1 10 Tf 48.0 181.9 Td (- Domains: Fundamentals of AI and ML; fundamentals of generative AI; applications of foundation) Tj ET
+BT /F1 10 Tf 62.0 168.4 Td (models; guidelines for responsible AI; security, compliance and governance for AI solutions.) Tj ET
+BT /F1 10 Tf 48.0 152.9 Td (- Exam facts to verify officially: AWS lists 65 questions, 90 minutes, foundational level, valid 3) Tj ET
+BT /F1 10 Tf 62.0 139.4 Td (years. Fees/languages change - confirm before booking.) Tj ET
+BT /F1 10 Tf 48.0 123.9 Td (- Study plan \(3-4 weeks\): AWS Skill Builder exam prep plan -> Amazon Bedrock/SageMaker concepts ->) Tj ET
+BT /F1 10 Tf 62.0 110.4 Td (responsible AI and governance -> official practice questions.) Tj ET
+BT /F1 10 Tf 48.0 94.9 Td (- Official resources:) Tj ET
+BT /F1 10 Tf 62.0 81.4 Td (https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html and) Tj ET
+BT /F1 10 Tf 62.0 67.9 Td (AWS Skill Builder.) Tj ET
+BT /F1 10 Tf 48.0 52.4 Td (- Lab practise: Free-tier/Bedrock playground where available with fake prompts only, billing alarm on,) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 9 of 11) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 4382 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (compare model outputs, record cost/latency/quality trade-offs.) Tj ET
+BT /F1 10 Tf 48.0 765.0 Td (- Interview link: Foundation model use case, responsible AI, security/governance; compare with) Tj ET
+BT /F1 10 Tf 62.0 751.5 Td (AZ-900/AI-901 notes.) Tj ET
+BT /F2 13 Tf 48.0 706.5 Td (Google Cloud Generative AI Leader) Tj ET
+BT /F1 10 Tf 48.0 673.5 Td (- Level / for: Proctored certification for any job role, technical or non-technical, focused on) Tj ET
+BT /F1 10 Tf 62.0 660.0 Td (business transformation with generative AI.) Tj ET
+BT /F1 10 Tf 48.0 644.5 Td (- Domains: Fundamentals of generative AI; Google Cloud's generative AI offerings; techniques to) Tj ET
+BT /F1 10 Tf 62.0 631.0 Td (improve generative AI model output; business strategies for a successful generative AI solution.) Tj ET
+BT /F1 10 Tf 48.0 615.5 Td (- Exam facts to verify officially: Google lists 90 minutes, 50-60 multiple-choice questions, no) Tj ET
+BT /F1 10 Tf 62.0 602.0 Td (prerequisites, validity 3 years, renewal options through Google Skills. Fee/tax/languages change -) Tj ET
+BT /F1 10 Tf 62.0 588.5 Td (confirm before booking.) Tj ET
+BT /F1 10 Tf 48.0 573.0 Td (- Study plan \(2-4 weeks\): Google Skills Generative AI Leader learning path -> Gemini/NotebookLM/Vertex) Tj ET
+BT /F1 10 Tf 62.0 559.5 Td (AI concepts -> prompt/output improvement techniques -> sample questions.) Tj ET
+BT /F1 10 Tf 48.0 544.0 Td (- Official resources: https://cloud.google.com/learn/certification/generative-ai-leader) Tj ET
+BT /F1 10 Tf 48.0 528.5 Td (- Related course certificate: Google Prompting Essentials \(above\) is separate course learning, not) Tj ET
+BT /F1 10 Tf 62.0 515.0 Td (this exam.) Tj ET
+BT /F1 10 Tf 48.0 499.5 Td (- Lab practise: Design one fake business use case: problem, data, model choice, prompt/RAG approach,) Tj ET
+BT /F1 10 Tf 62.0 486.0 Td (evaluation metric, risk/governance, rollout and training plan.) Tj ET
+BT /F1 10 Tf 48.0 470.5 Td (- Interview link: AI adoption strategy, ROI, responsible AI; see AI Governance Notes and PMI-CPMAI) Tj ET
+BT /F1 10 Tf 62.0 457.0 Td (above.) Tj ET
+BT /F2 13 Tf 48.0 411.9 Td (IBM AI Engineering Professional Certificate) Tj ET
+BT /F1 10 Tf 48.0 378.9 Td (- Type: IBM Professional Certificate series on Coursera - graded course certificate, not a proctored) Tj ET
+BT /F1 10 Tf 62.0 365.4 Td (IBM exam.) Tj ET
+BT /F1 10 Tf 48.0 349.9 Td (- Level / for: Intermediate. Aspiring AI/ML engineers with Python; broader and deeper than vendor) Tj ET
+BT /F1 10 Tf 62.0 336.4 Td (fundamentals.) Tj ET
+BT /F1 10 Tf 48.0 320.9 Td (- Domains: Machine learning and deep learning with Python; neural networks including) Tj ET
+BT /F1 10 Tf 62.0 307.4 Td (CNN/RNN/autoencoders; computer vision and NLP; generative AI/LLMs, RAG and LangChain applications;) Tj ET
+BT /F1 10 Tf 62.0 293.9 Td (libraries such as scikit-learn, Keras, PyTorch and TensorFlow.) Tj ET
+BT /F1 10 Tf 48.0 278.4 Td (- Related IBM option: IBM Generative AI Engineering Professional Certificate focuses more on LLMs,) Tj ET
+BT /F1 10 Tf 62.0 264.9 Td (transformers, prompt engineering, fine-tuning, RAG and agents.) Tj ET
+BT /F1 10 Tf 48.0 249.4 Td (- Study plan: Plan months, not days, at a steady weekly pace. Finish projects properly - portfolio) Tj ET
+BT /F1 10 Tf 62.0 235.9 Td (matters more than speed. Check current course count, price/subscription and financial-aid terms on) Tj ET
+BT /F1 10 Tf 62.0 222.4 Td (Coursera before enrolling.) Tj ET
+BT /F1 10 Tf 48.0 206.9 Td (- Official resources: https://www.coursera.org/professional-certificates/ibm-generative-ai-engineering) Tj ET
+BT /F1 10 Tf 62.0 193.4 Td (and the IBM AI Engineering Professional Certificate page on Coursera.) Tj ET
+BT /F1 10 Tf 48.0 177.9 Td (- Lab practise: Keep every project in GitHub with README, dataset source/licence, evaluation results) Tj ET
+BT /F1 10 Tf 62.0 164.4 Td (and limitations. Fake/public data only.) Tj ET
+BT /F1 10 Tf 48.0 148.9 Td (- Interview link: Model evaluation, overfitting, RAG architecture, deployment monitoring; see AI) Tj ET
+BT /F1 10 Tf 62.0 135.4 Td (Notes.) Tj ET
+BT /F2 13 Tf 48.0 90.4 Td (DeepLearning.AI - courses and specializations) Tj ET
+BT /F1 10 Tf 48.0 57.4 Td (- Type: Online courses/specializations, mainly on Coursera and DeepLearning.AI. Shareable) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 10 of 11) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 3921 >>
+stream
+BT /F1 10 Tf 62.0 780.5 Td (course/specialization certificates where the paid certificate option is completed; not proctored) Tj ET
+BT /F1 10 Tf 62.0 767.0 Td (vendor certification.) Tj ET
+BT /F1 10 Tf 48.0 751.5 Td (- Beginner / non-technical: AI For Everyone and Generative AI for Everyone - what AI/gen AI can and) Tj ET
+BT /F1 10 Tf 62.0 738.0 Td (cannot do, business use and strategy.) Tj ET
+BT /F1 10 Tf 48.0 722.5 Td (- Foundations: Machine Learning Specialization \(DeepLearning.AI + Stanford Online\) -) Tj ET
+BT /F1 10 Tf 62.0 709.0 Td (supervised/unsupervised learning, evaluation, practical ML in Python.) Tj ET
+BT /F1 10 Tf 48.0 693.5 Td (- Depth: Deep Learning Specialization - neural networks, optimisation, CNNs, sequence models and) Tj ET
+BT /F1 10 Tf 62.0 680.0 Td (Transformers in Python/TensorFlow.) Tj ET
+BT /F1 10 Tf 48.0 664.5 Td (- LLM builder: Generative AI with Large Language Models \(with AWS\) - transformer architecture,) Tj ET
+BT /F1 10 Tf 62.0 651.0 Td (generative AI lifecycle, training/tuning/inference and deployment considerations.) Tj ET
+BT /F1 10 Tf 48.0 635.5 Td (- Prompting: ChatGPT Prompt Engineering for Developers and AI Prompting for Everyone - course) Tj ET
+BT /F1 10 Tf 62.0 622.0 Td (learning; see prompt engineering warning above.) Tj ET
+BT /F1 10 Tf 48.0 606.5 Td (- Study plan: Pick one path only: non-technical \(AI For Everyone -> Generative AI for Everyone\), ML) Tj ET
+BT /F1 10 Tf 62.0 593.0 Td (foundations \(Machine Learning Specialization\), or LLM builder \(Generative AI with LLMs -> RAG/agent) Tj ET
+BT /F1 10 Tf 62.0 579.5 Td (project\). Do assignments yourself; do not copy notebooks.) Tj ET
+BT /F1 10 Tf 48.0 564.0 Td (- Official resources: https://www.deeplearning.ai/courses?topics=Prompt%20Engineering,Deep%20Learning) Tj ET
+BT /F1 10 Tf 48.0 548.5 Td (- Lab practise: One portfolio project per specialization with evaluation, error analysis and a short) Tj ET
+BT /F1 10 Tf 62.0 535.0 Td (demo write-up.) Tj ET
+BT /F1 10 Tf 48.0 519.5 Td (- Interview link: Bias/variance, evaluation metrics, transformer/RAG explanation in simple words.) Tj ET
+BT /F2 13 Tf 48.0 437.4 Td (30-60-90 day example plan \(Microsoft support path\)) Tj ET
+BT /F1 10 Tf 48.0 404.4 Td (- Days 1-30: MS-900 + AZ-900 fundamentals, trial tenant practise daily.) Tj ET
+BT /F1 10 Tf 48.0 388.9 Td (- Days 31-60: MD-102 Intune labs, Interview Q&A revision, one lab write-up per week on the blog.) Tj ET
+BT /F1 10 Tf 48.0 373.4 Td (- Days 61-90: AZ-104 or SC-300 \(pick by job target\), mock exams, apply for roles while studying.) Tj ET
+BT /F2 13 Tf 48.0 328.4 Td (Exam-day checklist) Tj ET
+BT /F1 10 Tf 48.0 295.4 Td (- Government ID matching the booking name; quiet room if online proctored; test system check the day) Tj ET
+BT /F1 10 Tf 62.0 281.9 Td (before.) Tj ET
+BT /F1 10 Tf 48.0 266.4 Td (- Flag hard questions and return; manage time per question; no dumps, no notes - vendor rules.) Tj ET
+BT /F1 10 Tf 48.0 250.9 Td (- After the result, add the credential to LinkedIn/profile only when officially issued, and note the) Tj ET
+BT /F1 10 Tf 62.0 237.4 Td (renewal rule \(many Microsoft certs renew free yearly on Microsoft Learn; CompTIA needs CEUs; Cisco/AWS) Tj ET
+BT /F1 10 Tf 62.0 223.9 Td (typically 3 years; PMI-CPMAI needs 30 PDUs every 3 years - verify current rules officially\).) Tj ET
+BT /F1 10 Tf 48.0 190.9 Td (Blog: https://techstack-it.blogspot.com/) Tj ET
+BT /F1 10 Tf 48.0 175.4 Td (Scripts: https://github.com/tech-stack29/tech-stack-scripts) Tj ET
+BT /F1 10 Tf 48.0 159.9 Td (Study notes: README) Tj ET
+BT /F1 10 Tf 48.0 126.9 Td (Safety: practise in an isolated lab or trial tenant with fake users only. Review every command before) Tj ET
+BT /F1 10 Tf 48.0 113.4 Td (running it. Snapshot is not backup. Never paste company data or secrets into study tools or AI chats.) Tj ET
+BT /F1 8 Tf 48 30 Td (Tech Stack Certification Study Index - page 11 of 11) Tj ET
+endstream
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000184 00000 n 
+0000000281 00000 n 
+0000000383 00000 n 
+0000000519 00000 n 
+0000004825 00000 n 
+0000004961 00000 n 
+0000009570 00000 n 
+0000009707 00000 n 
+0000014392 00000 n 
+0000014530 00000 n 
+0000018795 00000 n 
+0000018933 00000 n 
+0000023205 00000 n 
+0000023343 00000 n 
+0000028011 00000 n 
+0000028149 00000 n 
+0000033563 00000 n 
+0000033701 00000 n 
+0000038894 00000 n 
+0000039032 00000 n 
+0000044337 00000 n 
+0000044475 00000 n 
+0000048910 00000 n 
+0000049048 00000 n 
+trailer
+<< /Size 27 /Root 1 0 R >>
+startxref
+53022
+%%EOF
